@@ -1,8 +1,81 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title> Sergio Leone's The Man with No Name Trilogy </title>
-        
-    </head>
-    <body></body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Sergio Leone's Dollars Trilogy: three landmark spaghetti westerns starring Clint Eastwood.">
+    <title>The Man with No Name Trilogy | Sergio Leone</title>
+    <link rel="stylesheet" href="Style.CSS">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.HTML">THE DOLLARS TRILOGY</a>
+        <nav aria-label="Main navigation">
+            <a href="index.HTML" aria-current="page">Overview</a>
+            <a href="sergio-leone.HTML">Sergio Leone</a>
+            <a href="clint-eastwood.HTML">Clint Eastwood</a>
+            <a href="fistful.HTML">A Fistful of Dollars</a>
+            <a href="few-dollars-more.HTML">For a Few Dollars More</a>
+            <a href="good-bad-ugly.HTML">The Good, the Bad and the Ugly</a>
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Light mode</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">Three films. One unforgettable legend.</p>
+            <h1>The Man with<br>No Name</h1>
+            <p class="hero-copy">Enter Sergio Leone's West: a world of sunbaked towns, shifting loyalties and showdowns that changed the western forever.</p>
+            <a class="button" href="#films">Explore the trilogy <span aria-hidden="true">↓</span></a>
+            <span class="hero-mark" aria-hidden="true">★</span>
+        </section>
+
+        <section class="overview-pager content-width" id="films" aria-label="Trilogy overview">
+            <p class="eyebrow pager-status" id="page-number" aria-live="polite">Page 1 of 4</p>
+            <div class="overview-pages">
+                <article class="overview-panel card-one" aria-current="step">
+                    <p class="card-number">The director</p>
+                    <h2>Sergio Leone</h2>
+                    <p class="card-description">Italian filmmaker Sergio Leone (1929–1989) helped reinvent the western with expressive close-ups, patient tension, striking landscapes and unforgettable music. His three “Dollars” films made Clint Eastwood an international star and became classics of the spaghetti western genre.</p>
+                    <p class="card-description">Start with the man behind the camera, then follow the trilogy in release order.</p>
+                    <a class="card-link" href="sergio-leone.HTML">Explore Leone's life and films <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="overview-panel card-two">
+                    <p class="card-number">The actor</p>
+                    <h2>Clint Eastwood</h2>
+                    <p class="card-description">Clint Eastwood became an international star as the laconic gunslinger in Leone's westerns. He went on to build a long career as an actor, director and producer, with acclaimed films including Unforgiven and Million Dollar Baby.</p>
+                    <a class="card-link" href="clint-eastwood.HTML">Explore Eastwood's life and work <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="overview-panel card-one">
+                    <p class="card-number">01 / 1964</p>
+                    <h2>A Fistful of Dollars</h2>
+                    <p class="card-description">A mysterious gunman rides into San Miguel, a town split between two powerful families. He plays their rivalry to his advantage, while taking a stand against the violence hurting the townspeople.</p>
+                    <a class="card-link" href="fistful.HTML">Read about the film <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="overview-panel card-two">
+                    <p class="card-number">02 / 1965</p>
+                    <h2>For a Few Dollars More</h2>
+                    <p class="card-description">Two bounty hunters—a nameless stranger and Colonel Mortimer—join forces to pursue El Indio, a dangerous outlaw whose crimes connect to Mortimer's past.</p>
+                    <a class="card-link" href="few-dollars-more.HTML">Read about the film <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="overview-panel card-three">
+                    <p class="card-number">03 / 1966</p>
+                    <h2>The Good, the Bad and the Ugly</h2>
+                    <p class="card-description">During the Civil War, Blondie, Tuco and Angel Eyes race to find buried Confederate gold. Each man has part of the secret—and his own reason to get there first.</p>
+                    <a class="card-link" href="good-bad-ugly.HTML">Read about the film <span aria-hidden="true">↗</span></a>
+                </article>
+            </div>
+            <div class="pager-controls">
+                <button class="button" id="next-page" type="button">Next Page <span aria-hidden="true">→</span></button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand" href="index.HTML">THE DOLLARS TRILOGY</a>
+        <p>A guide to Sergio Leone's western trilogy</p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="Script.Js"></script>
+</body>
 </html>
