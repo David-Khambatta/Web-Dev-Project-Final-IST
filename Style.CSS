@@ -428,6 +428,12 @@ h2,
         radial-gradient(ellipse at 75% 70%, #77704d 0%, #51432d 30%, #35291d 58%, #211a14 82%);
 }
 
+.film-hero-morricone {
+    background:
+        linear-gradient(90deg, rgb(22 17 12 / 93%) 0%, rgb(22 17 12 / 76%) 45%, rgb(22 17 12 / 24%) 100%),
+        radial-gradient(ellipse at 75% 70%, #9a7a45 0%, #665136 30%, #44301f 58%, #251d16 82%);
+}
+
 .back-link {
     margin-bottom: 45px;
     color: var(--muted);
@@ -498,6 +504,62 @@ h2,
 
 .film-story h2 {
     margin-bottom: 24px;
+}
+
+.other-films {
+    margin: 24px 0 28px;
+    padding-left: 24px;
+}
+
+.other-films > li {
+    margin-bottom: 18px;
+    color: var(--paper);
+}
+
+.other-films strong {
+    color: var(--gold);
+}
+
+.other-films ul {
+    margin: 8px 0 0;
+    padding-left: 20px;
+    color: var(--muted);
+}
+
+.other-films ul li {
+    margin: 4px 0;
+}
+
+.music-table-wrap {
+    margin-top: 28px;
+    overflow-x: auto;
+}
+
+.music-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: var(--muted);
+    font-size: .88rem;
+}
+
+.music-table th,
+.music-table td {
+    padding: 13px 12px;
+    border-top: 1px solid rgb(240 229 207 / 17%);
+    text-align: left;
+    vertical-align: top;
+}
+
+.music-table th {
+    color: var(--gold);
+    font-size: .7rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.music-table td:first-child {
+    color: var(--paper);
+    font-weight: 700;
 }
 
 .next-film {
