@@ -18,26 +18,5 @@ if (window.jQuery) {
             window.localStorage.setItem('trilogy-theme', lightModeEnabled ? 'light' : 'dark');
         });
 
-        var $pages = $('.overview-panel');
-        var currentPage = 0;
-
-        $pages.not(':first').attr('hidden', true);
-
-        $('#next-page').on('click', function () {
-            var nextPage = (currentPage + 1) % $pages.length;
-            var $current = $pages.eq(currentPage);
-            var $next = $pages.eq(nextPage);
-            var $button = $(this);
-
-            $button.prop('disabled', true);
-            $current.stop(true, true).fadeOut(180, function () {
-                $current.removeAttr('aria-current').attr('hidden', true);
-                $next.removeAttr('hidden').hide().attr('aria-current', 'step').fadeIn(180, function () {
-                    currentPage = nextPage;
-                    $('#page-number').text('Page ' + (currentPage + 1) + ' of ' + $pages.length);
-                    $button.prop('disabled', false);
-                });
-            });
-        });
     });
 }
