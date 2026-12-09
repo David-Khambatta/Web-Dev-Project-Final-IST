@@ -562,7 +562,7 @@ h2,
     background-image:
         linear-gradient(90deg, rgb(22 17 12 / 93%) 0%, rgb(22 17 12 / 76%) 45%, rgb(22 17 12 / 24%) 100%),
         url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjRCjcIwoH9wYqQEtplEaWTKPUzkGAIxh6p3b8FI8Cmw&s=10");
-    background-position: center;
+    background-position: center 25%;
     background-size: cover;
 }
 
@@ -818,6 +818,10 @@ h2,
         padding-left: 7vw;
     }
 
+    .film-hero-three {
+        background-position: center 20%;
+    }
+
     .site-footer {
         align-items: flex-start;
         flex-direction: column;
@@ -910,7 +914,7 @@ body.light-mode .film-hero-three {
     background-image:
         linear-gradient(90deg, rgb(243 232 213 / 92%) 0%, rgb(243 232 213 / 78%) 45%, rgb(243 232 213 / 38%) 100%),
         url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjRCjcIwoH9wYqQEtplEaWTKPUzkGAIxh6p3b8FI8Cmw&s=10");
-    background-position: center;
+    background-position: center 25%;
     background-size: cover;
 }
 
