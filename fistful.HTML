@@ -18,8 +18,14 @@
             <a href="fistful.HTML" aria-current="page">A Fistful of Dollars</a>
             <a href="few-dollars-more.HTML">For a Few Dollars More</a>
             <a href="good-bad-ugly.HTML">The Good, the Bad and the Ugly</a>
-            <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Light mode</button>
         </nav>
+        <div class="header-actions">
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Light mode</button>
+            <form class="site-search" role="search">
+                <input id="site-search-input" name="search" type="search" aria-label="Search all pages" autocomplete="off" aria-controls="site-search-results">
+                <div class="search-results" id="site-search-results" role="status" aria-live="polite" hidden></div>
+            </form>
+        </div>
     </header>
     <main>
         <section class="film-hero film-hero-one">
